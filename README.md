@@ -1,6 +1,6 @@
 # Increasing human exposure to low-quality dark sky despite its shrinking area
 
-Research code • v1.0.0-rc1 • 14 December 2026
+Research code • 
 
 The study covers 2012–2023, a fixed domain of 198 countries and 10,944 cities, and intervention scenarios for 2050. Dark sky quality (DSQ) combines nighttime lights, aerosol optical depth and cloud conditions. A cell is classified as low quality when DSQ ≤ 0.8990.
 
